@@ -142,6 +142,74 @@ sup, sub {
         text-decoration: underline;
     }
 }
+/* App promotion section - only visible in print/PDF */
+.app-promo {
+    display: none;
+}
+
+@media print {
+    .app-promo {
+        display: block;
+        margin-top: 40px;
+        padding: 25px;
+        border: 3px solid #000;
+        border-radius: 12px;
+        background-color: #f5f5f5;
+        page-break-inside: avoid;
+    }
+    
+    .app-promo h2 {
+        text-align: center;
+        margin-top: 0;
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    
+    .app-promo .app-title {
+        text-align: center;
+        font-size: 24px;
+        font-weight: bold;
+        margin: 15px 0;
+        padding: 10px;
+        background-color: #e8e8e8;
+        border-radius: 8px;
+    }
+    
+    .app-promo .tagline {
+        text-align: center;
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+    
+    .app-promo ul {
+        margin: 15px 0;
+        padding-left: 30px;
+        list-style: none;
+    }
+    
+    .app-promo li {
+        margin: 10px 0;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+    
+    .app-promo .download-info {
+        text-align: center;
+        margin-top: 25px;
+        padding-top: 15px;
+        border-top: 1px dashed #000;
+    }
+    
+    .app-promo .download-info p {
+        margin: 5px 0;
+        font-size: 13px;
+    }
+    
+    .app-promo .store-name {
+        font-size: 16px;
+        font-weight: bold;
+    }
+}
 </style>
 </head>
 <body>
@@ -615,7 +683,28 @@ b) White/bluish white precipitate
 <td>Magnesium confirmed</td>
 </tr>
 </table>
-
+<div class="app-promo">
+    <h2>📱 Practice Salt Analysis Virtually!</h2>
+    <p class="app-title">+2 Chemistry Salt Analysis</p>
+    <p class="tagline">Master salt analysis with our easy-to-use mobile app!</p>
+    
+    <ul>
+        <li>✅ <strong>Super Easy to Use</strong> – Simple, intuitive interface designed for students</li>
+        <li>✅ <strong>Virtual Lab Experience</strong> – Practice salt analysis anytime, anywhere without chemicals</li>
+        <li>✅ <strong>Step-by-Step Guidance</strong> – Follow each test with clear instructions & observations</li>
+        <li>✅ <strong>Interactive Learning</strong> – Tap to perform tests and see realistic reactions</li>
+        <li>✅ <strong>Complete Reference</strong> – All anion and cation tests organized in one place</li>
+        <li>✅ <strong>Exam Ready</strong> – Perfect preparation for +2 Chemistry practicals</li>
+        <li>✅ <strong>Learn by Doing</strong> – Practice unlimited times until you're confident</li>
+        <li>✅ <strong>Works Offline</strong> – No internet needed once downloaded</li>
+    </ul>
+    
+    <div class="download-info">
+        <p class="store-name">📲 Download FREE from Google Play Store</p>
+        <p>Search: "<strong>+2 Chemistry Salt Analysis</strong>"</p>
+        <p style="font-size: 11px; margin-top: 10px;">Start practicing today – No lab, no mess, just learning!</p>
+    </div>
+</div>
 <script>
 // Theme switcher
 function toggleTheme() {
